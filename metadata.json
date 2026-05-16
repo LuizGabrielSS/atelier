@@ -1,0 +1,6 @@
+{
+  "name": "Atelier AI",
+  "description": "Plataforma premium de curadoria de moda impulsionada por IA para criação de looks personalizados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
